@@ -1,10 +1,11 @@
+ReadableStreamDefaultController
 import React from 'react'
-const connections = () => {
+const Connections = () => {
   return (
-    <div>
+    <div> 
 
-    </div>
-  )
-}   
 
+    </div>  )
+}
 export default Connections
+
